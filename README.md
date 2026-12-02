@@ -24,7 +24,7 @@ changes in one place.
 2. Add its name, family and label to `icons.json`.
 3. `npm run build`, look at it in `dist/svg/`, and commit `dist/` too:
    installs from GitHub don't build.
-4. Raise the version in `package.json` and tag it (`v1.1.0`); then raise the
+4. Raise the version in `package.json` and tag it (`v1.2.0`); then raise the
    tag where it's installed.
 
 Names are stored by the server (a category's `icon`), so don't rename one.
@@ -32,7 +32,7 @@ Names are stored by the server (a category's `icon`), so don't rename one.
 ## Using it
 
 ```
-npm install github:mervynstunner/ugyard-icons#v1.0.0
+npm install github:mervynstunner/ugyard-icons#v1.1.0
 ```
 
 ```js

@@ -1,14 +1,14 @@
 {
   "tech": {
     "light": {
-      "main": "#2B5C9E",
-      "accent": "#86B4EC",
-      "tile": "#E6EFFA"
+      "main": "#145C38",
+      "accent": "#7CC59A",
+      "tile": "#E6F4EC"
     },
     "dark": {
-      "main": "#9CC3F2",
-      "accent": "#3D6CA8",
-      "tile": "#16263A"
+      "main": "#8ED3AA",
+      "accent": "#2E7A50",
+      "tile": "#0F2A1D"
     }
   },
   "fashion": {
