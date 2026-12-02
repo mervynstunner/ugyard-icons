@@ -4,3 +4,6 @@ export type Theme = 'light' | 'dark';
 export type Colors = { main: string; accent: string; tile: string };
 export const families: Record<Family, Record<Theme, Colors>>;
 export const icons: Record<IconName, { family: Family; body: string }>;
+export type VehicleName = 'motorbike' | 'car' | 'bicycle' | 'foot';
+export const vehicles: Record<VehicleName, string>;
+export const vehicleColors: Record<'body' | 'shade' | 'glass' | 'tyre' | 'metal' | 'light' | 'signal' | 'ground', string>;

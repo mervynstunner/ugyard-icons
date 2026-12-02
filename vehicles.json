@@ -1,0 +1,4 @@
+{
+  "names": ["motorbike", "car", "bicycle", "foot"],
+  "colors": { "body": "#1B7A4B", "shade": "#145C38", "glass": "#BFDDEB", "tyre": "#23282B", "metal": "#AEB6BA", "light": "#FFE08A", "signal": "#E2533D", "ground": "#D9DEDB" }
+}

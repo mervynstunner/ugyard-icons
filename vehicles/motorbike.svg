@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96">
+  <ellipse cx="80" cy="85" rx="66" ry="4" fill="ground"/>
+  <path d="M36 66l14.0 0.0 M36 66l9.9 9.9 M36 66l0.0 14.0 M36 66l-9.9 9.9 M36 66l-14.0 0.0 M36 66l-9.9 -9.9 M36 66l-0.0 -14.0 M36 66l9.9 -9.9" fill="none" stroke="metal" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="36" cy="66" r="15.5" fill="none" stroke="tyre" stroke-width="6"/>
+  <circle cx="36" cy="66" r="4" fill="metal"/>
+  <path d="M126 66l14.0 0.0 M126 66l9.9 9.9 M126 66l0.0 14.0 M126 66l-9.9 9.9 M126 66l-14.0 0.0 M126 66l-9.9 -9.9 M126 66l-0.0 -14.0 M126 66l9.9 -9.9" fill="none" stroke="metal" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="126" cy="66" r="15.5" fill="none" stroke="tyre" stroke-width="6"/>
+  <circle cx="126" cy="66" r="4" fill="metal"/>
+  <path d="M36 66l38-5" fill="none" stroke="metal" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126 66L109 30" fill="none" stroke="metal" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 44l16 22h20l12-28" fill="none" stroke="shade" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="70" y="48" width="26" height="19" rx="4" fill="metal"/>
+  <path d="M74 53h18M74 57.500h18M74 62h18" fill="none" stroke="tyre" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M88 68l-10 6H34" fill="none" stroke="metal" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="26" y="71" width="20" height="6" rx="3" fill="tyre"/>
+  <path d="M19 56c3-11 12-17 24-17h16l-3 7H42c-9 0-14 5-17 12z" fill="body"/>
+  <path d="M110 52c7-8 26-8 33 5l-5 2c-6-8-17-9-24-4z" fill="body"/>
+  <path d="M54 42h22l-3 13c-10 1-17-4-19-13z" fill="shade"/>
+  <path d="M30 35c0-4 3-6 7-6h32c4 0 7 3 9 8l1 5H40c-6 0-10-3-10-7z" fill="tyre"/>
+  <path d="M73 35c4-9 14-13 25-12 8 .6 12 5 13 11l-5 9H78c-4 0-7-4-5-8z" fill="body"/>
+  <path d="M80 33c4-4 10-6 17-5l-1 4c-5 0-9 1-13 4z" fill="shade"/>
+  <path d="M109 30l-6-12-9-1" fill="none" stroke="tyre" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="116" cy="31" r="7" fill="tyre"/>
+  <circle cx="118" cy="31" r="5" fill="light"/>
+  <rect x="22" y="40" width="6" height="5" rx="2" fill="signal"/>
+</svg>
