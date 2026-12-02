@@ -1,0 +1,17 @@
+{
+  "name": "@ugyard/icons",
+  "version": "1.0.0",
+  "description": "Ugyard's own picture icons, drawn to one standard",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "default": "./index.js" },
+    "./svg/*": "./dist/svg/*"
+  },
+  "files": ["index.js", "index.d.ts", "dist"],
+  "sideEffects": false,
+  "scripts": { "build": "node scripts/build.mjs" }
+}

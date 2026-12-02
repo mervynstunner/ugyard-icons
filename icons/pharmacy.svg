@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <g transform="rotate(-45 24 24)">
+    <path d="M24 15H14a9 9 0 0 0 0 18h10z" fill="main"/>
+    <path d="M24 15h10a9 9 0 0 1 0 18H24z" fill="accent"/>
+    <rect x="11" y="19" width="10" height="3" rx="1.5" fill="tile"/>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+{
+  "tech": {
+    "light": {
+      "main": "#2B5C9E",
+      "accent": "#86B4EC",
+      "tile": "#E6EFFA"
+    },
+    "dark": {
+      "main": "#9CC3F2",
+      "accent": "#3D6CA8",
+      "tile": "#16263A"
+    }
+  },
+  "fashion": {
+    "light": {
+      "main": "#A8385A",
+      "accent": "#F0A2B8",
+      "tile": "#FBEAF0"
+    },
+    "dark": {
+      "main": "#F3AFC2",
+      "accent": "#9A3555",
+      "tile": "#3A1822"
+    }
+  },
+  "home": {
+    "light": {
+      "main": "#9A5410",
+      "accent": "#F0B45E",
+      "tile": "#FCEFDD"
+    },
+    "dark": {
+      "main": "#F3C27C",
+      "accent": "#94540F",
+      "tile": "#33230F"
+    }
+  },
+  "food": {
+    "light": {
+      "main": "#145C38",
+      "accent": "#7CC59A",
+      "tile": "#E6F4EC"
+    },
+    "dark": {
+      "main": "#8ED3AA",
+      "accent": "#2E7A50",
+      "tile": "#0F2A1D"
+    }
+  },
+  "care": {
+    "light": {
+      "main": "#74398A",
+      "accent": "#D4A4E4",
+      "tile": "#F4EBF8"
+    },
+    "dark": {
+      "main": "#DDB5EB",
+      "accent": "#7A4290",
+      "tile": "#2B1934"
+    }
+  },
+  "leisure": {
+    "light": {
+      "main": "#0E666E",
+      "accent": "#6CC4C6",
+      "tile": "#E2F3F3"
+    },
+    "dark": {
+      "main": "#84D3D4",
+      "accent": "#1E7C80",
+      "tile": "#0D2B2D"
+    }
+  }
+}
